@@ -1,0 +1,6 @@
+{
+  "name": "Egyptian Tax Calculator 2025",
+  "description": "حاسبة مبسطة ودقيقة لقيمة ضريبة الدخل الشخصية في مصر لعام 2025 بناءً على آخر تعديلات قانون الضرائب لأصحاب المهن والرواتب والأرباح التجارية والمهنية والشركات الفردية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
